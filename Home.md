@@ -34,4 +34,4 @@ Otpornik (10kΩ) spojen između tipkala i GND.
 
 * Detekcija pokreta: PIR senzor generira prekid kada detektira pokret, postavljajući zastavicu motionDetected. U glavnoj petlji, kada je motionDetected true, ispisuje se poruka "Motion detected!", LED dioda svijetli 3 sekunde, a zastavica se resetira. 
 
-Mjerenje temperature: NTC termistor se koristi za očitavanje temperature. Temperatura se izračunava i ispisuje na serijski monitor svakih 1 sekundu.
+* Mjerenje temperature: NTC termistor se koristi za očitavanje temperature. Temperatura se izračunava i ispisuje na serijski monitor svakih 1 sekundu.
