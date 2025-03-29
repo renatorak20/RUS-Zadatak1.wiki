@@ -32,13 +32,15 @@ Otpornik (10kΩ) spojen između tipkala i GND.
 
 ## Funkcionalnosti 
 
-* Detekcija pritiska tipkala: Kada se pritisne tipkalo, generira se prekid koji postavlja zastavicu buttonPressed. U glavnoj petlji, kada je buttonPressed true, ispisuje se poruka "Button pressed!", LED dioda svijetli 3 sekunde a zastavica se resetira. 
+* Detekcija pritiska gumba: Kada se pritisne tipkalo, generira se prekid koji postavlja zastavicu isButtonPressed. U glavnoj petlji, kada je isButtonPressed true, ispisuje se poruka "Button pressed!", LED dioda svijetli 3 sekunde a zastavica se zatim resetira. 
 
-* Detekcija pokreta: PIR senzor generira prekid kada detektira pokret, postavljajući zastavicu motionDetected na true. U glavnoj petlji, kada je motionDetected true, ispisuje se poruka "Motion detected!", LED dioda svijetli 3 sekunde, a zastavica se resetira. 
+* Detekcija pokreta: PIR senzor generira prekid kada detektira pokret, postavljajući zastavicu isMotionDetected na true. U glavnoj petlji, kada je motionDetected true, ispisuje se poruka "Motion detected!", LED dioda svijetli 3 sekunde, a zastavica se resetira. 
 
 * Mjerenje temperature: NTC termistor se koristi za očitavanje temperature. Temperatura se izračunava i ispisuje na serijski monitor svakih 1 sekundu.
 
-* U slučaju kada su zastavice za timer i gumb obje postavljene na true, prvo se odvija sekvenca za timer pa tek onda za gumb.
+* U sistemu postoji timer koji se okida svakih 10 sekundi te se poruka "Timer triggered!" ispisuje.
+
+* U slučaju kada su zastavice za timer i isButtonPressed obje postavljene na true, prvo se odvija sekvenca za timer pa tek onda za gumb.
 
 
 ### Link za projekt na wokwi stranici je: https://wokwi.com/projects/426514318953497601
