@@ -42,5 +42,7 @@ Otpornik (10kΩ) spojen između tipkala i GND.
 
 * U slučaju kada su zastavice za timer i isButtonPressed obje postavljene na true, prvo se odvija sekvenca za timer pa tek onda za gumb.
 
+* Prioriteti su: detekcija pokreta, timer, gumb te onda temperatura.
+
 
 ### Link za projekt na wokwi stranici je: https://wokwi.com/projects/426514318953497601
