@@ -13,11 +13,9 @@ Ovaj projekt koristi Arduino Uno za detekciju pritiska tipkala, pokreta pomoću 
 Ovaj projekt koristi sljedeće komponente:
 
 Arduino Uno: Glavna razvojna ploča. 
-NTC Termistor: Koristi se za mjerenje temperature. 
-PIR Senzor pokreta: Detektira kretanje. 
 Tipkalo (Push Button): Generira prekid na pritisak. 
 LED dioda: Vizualna indikacija detekcije pokreta. 
-Otpornik (10kΩ): Koristi se s NTC termistorom za naponski djelitelj. 
+HC-SR04 Ultrasonic Distance Sensor: senzor za mjerenje udaljenosti.
 
 ## Spoj 
 
