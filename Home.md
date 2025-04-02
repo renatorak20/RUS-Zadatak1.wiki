@@ -9,10 +9,10 @@
 
 Ovaj projekt koristi sljedeće komponente:
 
-Arduino Uno: Glavna razvojna ploča. 
-Tipkalo (Push Button): Generira prekid na pritisak. 
-LED dioda: Vizualna indikacija detekcije pokreta. 
-HC-SR04 Ultrasonic Distance Sensor: senzor za mjerenje udaljenosti.
+* Arduino Uno: Glavna razvojna ploča. 
+*Tipkalo (Push Button): Generira prekid na pritisak. 
+* LED dioda: Vizualna indikacija detekcije pokreta. 
+* HC-SR04 Ultrasonic Distance Sensor: senzor za mjerenje udaljenosti.
 
 
 ## Funkcionalnosti 
