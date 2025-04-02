@@ -1,6 +1,4 @@
 # Upravljanje višestrukim prekidima s Arduinom 
-Dobrodošli u projekt upravljanja višestrukim prekidima s Arduinom.<br>
-Ovaj projekt koristi Arduino Uno za detekciju pritiska tipkala, pokreta pomoću PIR senzora i mjerenje temperature pomoću NTC termistora. LED dioda se koristi za vizualnu indikaciju detekcije pokreta.
 
 ## Sadržaj
 * Komponente 
