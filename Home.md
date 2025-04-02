@@ -4,7 +4,6 @@ Ovaj projekt koristi Arduino Uno za detekciju pritiska tipkala, pokreta pomoću 
 
 ## Sadržaj
 * Komponente 
-* Spoj 
 * Funkcionalnosti 
 * Kod 
 
@@ -17,30 +16,16 @@ Tipkalo (Push Button): Generira prekid na pritisak.
 LED dioda: Vizualna indikacija detekcije pokreta. 
 HC-SR04 Ultrasonic Distance Sensor: senzor za mjerenje udaljenosti.
 
-## Spoj 
-
-NTC Termistor: Spojen na analogni pin A0. 
-PIR Senzor: VCC na 5V, GND na GND, OUT na digitalni pin 3. 
-Tipkalo: Jedan kraj na digitalni pin 2, drugi kraj na GND. 
-LED dioda: Anoda na digitalni pin 13, katoda na GND za motion trigger.
-LED dioda: Anoda na digitalni pin 4, katoda na GND za gumb trigger.
-LED dioda: Anoda na digitalni pin 12, katoda na GND za timer trigger.
-Otpornik (10kΩ) spojen između tipkala i GND. 
-
 
 ## Funkcionalnosti 
 
-* Detekcija pritiska gumba: Kada se pritisne tipkalo, generira se prekid koji postavlja zastavicu isButtonPressed. U glavnoj petlji, kada je isButtonPressed true, ispisuje se poruka "Button pressed!", LED dioda svijetli 3 sekunde a zastavica se zatim resetira. 
+* U sistemu postoji timer koji se okida svake sekunde te ima svoj indikator tj. žutu LED diodu.
 
-* Detekcija pokreta: PIR senzor generira prekid kada detektira pokret, postavljajući zastavicu isMotionDetected na true. U glavnoj petlji, kada je motionDetected true, ispisuje se poruka "Motion detected!", LED dioda svijetli 3 sekunde, a zastavica se resetira. 
+* Detekcija pritiska gumba(postoje 3 gumba sa 3 odgovarajuća indikatora pritiska tj. LED diode, crvena, plava i zelena): Kada se pritisne tipkalo, generira se prekid koji postavlja zastavicu isButtonPressedX. U glavnoj petlji, kada je isButtonPressed true, LED dioda svijetli pola sekunde a zastavica se zatim resetira.
 
-* Mjerenje temperature: NTC termistor se koristi za očitavanje temperature. Temperatura se izračunava i ispisuje na serijski monitor svakih 1 sekundu.
+* Senzor za mjerenje udaljenosti: u slučaju kada senzor izmjeri udaljenost manju od 100cm, svijetlo plava LED dioda će početi trepteriti svakih 200ms.
 
-* U sistemu postoji timer koji se okida svakih 10 sekundi te se poruka "Timer triggered!" ispisuje.
-
-* U slučaju kada su zastavice za timer i isButtonPressed obje postavljene na true, prvo se odvija sekvenca za timer pa tek onda za gumb.
-
-* Prioriteti su: detekcija pokreta, timer, gumb te onda temperatura.
+* Prioriteti po redu su: 1. tajmer, 2. led diode (po brojevima od 1-3), 3. senzor udaljenosti
 
 
-### Link za projekt na wokwi stranici je: https://wokwi.com/projects/426514318953497601
+### Link za projekt na wokwi stranici je: https://wokwi.com/projects/427150239314128897
